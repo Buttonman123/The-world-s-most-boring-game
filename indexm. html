@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #c4c4c4;
+            font-family: system-ui, sans-serif;
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 18px;
+            background-color: #808080;
+            color: #333;
+            border: 2px solid #666;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="void(0)">just click</button>
+</body>
+</html>
